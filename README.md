@@ -1,11 +1,11 @@
 # DocRAG Studio
 
-A lightweight FastAPI app that lets you upload a PDF and chat with grounded answers using a simple RAG pipeline.
+A lightweight FastAPI app that lets you upload a PDF and chat with grounded answers using a simple text based RAG pipeline.
 
 ## Features
 - PDF upload and processing
 - Chunked retrieval with ChromaDB
-- Gemini-powered responses
+- OpenAI-powered responses
 - Clean, responsive UI for demos and internal tools
 
 ## Tech Stack
