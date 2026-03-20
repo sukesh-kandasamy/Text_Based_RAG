@@ -67,7 +67,7 @@ python main.py
 3. Ask questions about the document in the chat panel.
 
 ## Notes
-- The ChromaDB persistence path is set to `/<CHROMA_FOLDER_NAME>/<CHROMA_DB_NAME>` in `rag_connector.py`. Update it if you want a different local path.
+- The ChromaDB persistence path is set to `./<CHROMA_FOLDER_NAME>/<CHROMA_DB_NAME>` in `rag_connector.py`. Update it if you want a different local path.
 - The current pipeline uses simple fixed-size chunking and basic prompt construction.
 
 ## Troubleshooting
